@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shivang — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- corner registration marks, part of the blueprint motif -->
+  <div class="corner corner--tl" aria-hidden="true"></div>
+  <div class="corner corner--tr" aria-hidden="true"></div>
+  <div class="corner corner--bl" aria-hidden="true"></div>
+  <div class="corner corner--br" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <span class="navbar__mark">YN / PORTFOLIO</span>
+    <nav class="navbar__links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section id="hero" class="section hero">
+    <p class="coord">SEC.01 — HERO</p>
+    <h1 class="hero__title">
+      Hi, I'm <span class="accent">Your Name</span>.<br />
+      I build things for the web.
+    </h1>
+    <p class="hero__subtitle">
+      A short line about who you are — e.g. "Front-end developer turning
+      ideas into clean, usable interfaces." Replace this with your own tagline.
+    </p>
+    <div class="hero__cta">
+      <a href="#contact" class="btn btn--primary">Get in touch</a>
+      <a href="#skills" class="btn btn--ghost">See my skills</a>
+    </div>
+    <div class="dim-line" aria-hidden="true"><span>001</span></div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section about">
+    <p class="coord">SEC.02 — ABOUT ME</p>
+    <div class="about__grid">
+      <div class="about__portrait">
+        <!-- Swap this div for <img src="images/profile.jpg" alt="Your Name"> once you add a real photo -->
+        <div class="portrait-frame">
+          <span>YN</span>
+        </div>
+        <p class="portrait-caption">FIG. 01 — PROFILE</p>
+      </div>
+      <div class="about__text">
+        <h2>About Me</h2>
+        <p>
+          Write two or three sentences about who you are, what you do, and
+          what drives you. Mention your background, what you're currently
+          learning, and the kind of work you enjoy most.
+        </p>
+        <p>
+          Add a second paragraph here — your goals, a fun fact, or what
+          makes your approach to building things different.
+        </p>
+        <ul class="about__facts">
+          <li><span>Based in</span> Your City, Country</li>
+          <li><span>Focus</span> Web Development</li>
+          <li><span>Currently</span> Learning HTML &amp; CSS</li>
+        </ul>
+      </div>
+    </div>
+    <div class="dim-line" aria-hidden="true"><span>002</span></div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section skills">
+    <p class="coord">SEC.03 — SKILLS</p>
+    <h2>Skills</h2>
+    <div class="skills__grid">
+      <div class="skill-card">
+        <span class="skill-card__index">01</span>
+        <h3>HTML</h3>
+        <p>Structuring content with clean, semantic markup.</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-card__index">02</span>
+        <h3>CSS</h3>
+        <p>Styling layouts, responsive design, and visual detail.</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-card__index">03</span>
+        <h3>JavaScript</h3>
+        <p>Adding interactivity and dynamic behavior to pages.</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-card__index">04</span>
+        <h3>Git &amp; GitHub</h3>
+        <p>Version control and collaborating on projects.</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-card__index">05</span>
+        <h3>Responsive Design</h3>
+        <p>Building layouts that work on any screen size.</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-card__index">06</span>
+        <h3>UI/UX Basics</h3>
+        <p>Thinking about usability and clear visual hierarchy.</p>
+      </div>
+    </div>
+    <div class="dim-line" aria-hidden="true"><span>003</span></div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section contact">
+    <p class="coord">SEC.04 — CONTACT</p>
+    <h2>Let's build something</h2>
+    <p class="contact__intro">
+      Have a project in mind or just want to say hi? Reach out below.
+    </p>
+
+    <form class="contact__form" action="#" method="POST">
+      <div class="field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+      </div>
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell me a bit about your project..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn--primary">Send message</button>
+    </form>
+
+    <div class="contact__socials">
+      <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:you@example.com">Email</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Your Name. Built with HTML &amp; CSS.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
